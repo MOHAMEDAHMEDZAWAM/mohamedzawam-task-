@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Courses | Course Organizer</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f7fb;
+  color: #222;
+}
+
+/* container */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #3f6df6;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #444;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+  color: #3f6df6;
+}
+
+/* header */
+.sub-header {
+  background: linear-gradient(to right,#eef2ff,#ffffff);
+  padding-bottom: 40px;
+}
+
+.page-title {
+  margin-top: 30px;
+}
+
+.page-title h1 {
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+
+.page-title p {
+  color: #555;
+  font-size: 14px;
+}
+
+/* table section */
+.table-section {
+  margin: 50px auto;
+}
+
+.table-wrapper {
+  background: white;
+  border-radius: 10px;
+  overflow-x: auto;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+}
+
+th, td {
+  padding: 14px;
+  text-align: left;
+  font-size: 14px;
+}
+
+th {
+  background: #3f6df6;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background: #f1f4ff;
+}
+
+tr:hover {
+  background: #e6ebff;
+}
+
+/* status */
+.status {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.completed {
+  background: #d4edda;
+  color: #155724;
+}
+
+.progress {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.planned {
+  background: #d1ecf1;
+  color: #0c5460;
+}
+
+/* footer */
+footer {
+  background: #111;
+  color: #ccc;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 40px;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  table {
+    min-width: 500px;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<header class="sub-header">
+
+  <nav class="navbar container">
+    <div class="logo">Course<span>Organizer</span></div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="courses.html" class="active">My Courses</a></li>
+      <li><a href="add-course.html">Add Course</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <div class="container page-title">
+    <h1>My Courses</h1>
+    <p>Track all your registered courses in one place.</p>
+  </div>
+
+</header>
+
+<main class="container table-section">
+
+  <div class="table-wrapper">
+
+    <table>
+
+      <thead>
+        <tr>
+          <th>Code</th>
+          <th>Course Name</th>
+          <th>Instructor</th>
+          <th>Hours</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+
+      <tbody>
+
+        <tr>
+          <td>IT101</td>
+          <td>Introduction to IT</td>
+          <td>Dr. Mahmoud</td>
+          <td>3</td>
+          <td><span class="status completed">Completed</span></td>
+        </tr>
+
+        <tr>
+          <td>CS112</td>
+          <td>Programming Basics</td>
+          <td>Dr. Soha</td>
+          <td>4</td>
+          <td><span class="status progress">In Progress</span></td>
+        </tr>
+
+        <tr>
+          <td>MA112</td>
+          <td>Discrete Mathematics</td>
+          <td>Dr. Khaled</td>
+          <td>3</td>
+          <td><span class="status completed">Completed</span></td>
+        </tr>
+
+        <tr>
+          <td>IT111</td>
+          <td>Electronics</td>
+          <td>Dr. Azza</td>
+          <td>2</td>
+          <td><span class="status progress">In Progress</span></td>
+        </tr>
+
+        <tr>
+          <td>MA113</td>
+          <td>Mathematics</td>
+          <td>Dr. Ahmed</td>
+          <td>3</td>
+          <td><span class="status planned">Planned</span></td>
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2026 Course Organizer</p>
+</footer>
+
+</body>
+</html>

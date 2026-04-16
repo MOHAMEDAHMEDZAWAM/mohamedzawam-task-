@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home | Course Organizer</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f7fb;
+  color: #222;
+}
+
+/* container */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #3f6df6;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #444;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+  color: #3f6df6;
+}
+
+/* hero */
+.hero-header {
+  background: linear-gradient(to right,#eef2ff,#ffffff);
+  padding-bottom: 60px;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+  gap: 40px;
+}
+
+.hero-text h1 {
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+.hero-subtitle {
+  color: #555;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+/* buttons */
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  margin-right: 10px;
+  transition: 0.2s;
+}
+
+.btn-primary {
+  background: #3f6df6;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #2f55d4;
+}
+
+.btn-secondary {
+  background: #e3e8ff;
+  color: #3f6df6;
+}
+
+/* hero card */
+.hero-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 220px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+}
+
+.mini-stat {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* features */
+.features {
+  margin: 60px auto;
+}
+
+.features h2 {
+  margin-bottom: 30px;
+}
+
+.feature-grid {
+  display: flex;
+  gap: 20px;
+}
+
+.feature-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  flex: 1;
+  transition: 0.2s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.icon-circle {
+  width: 40px;
+  height: 40px;
+  background: #3f6df6;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+/* footer */
+footer {
+  background: #111;
+  color: #ccc;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 40px;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .feature-grid {
+    flex-direction: column;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<header class="hero-header">
+
+  <nav class="navbar container">
+    <div class="logo">Course<span>Organizer</span></div>
+
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="courses.html">My Courses</a></li>
+      <li><a href="add-course.html">Add Course</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero container">
+    <div class="hero-text">
+      <h1>Personal Course Organizer</h1>
+      <p class="hero-subtitle">
+        Organize your study life easily and track all your courses in one place.
+      </p>
+
+      <a href="courses.html" class="btn btn-primary">View Courses</a>
+      <a href="add-course.html" class="btn btn-secondary">Add Course</a>
+    </div>
+
+    <div class="hero-card">
+      <h3>Quick Overview</h3>
+
+      <div class="mini-stat">
+        <span>Active Courses</span>
+        <strong>5</strong>
+      </div>
+
+      <div class="mini-stat">
+        <span>Completed</span>
+        <strong>2</strong>
+      </div>
+
+      <div class="mini-stat">
+        <span>Planned</span>
+        <strong>1</strong>
+      </div>
+    </div>
+  </div>
+
+</header>
+
+<main class="container features">
+  <h2>Why Use This Platform?</h2>
+
+  <div class="feature-grid">
+
+    <div class="feature-card">
+      <div class="icon-circle">1</div>
+      <h3>Easy Navigation</h3>
+      <p>Move between pages smoothly and fast.</p>
+    </div>
+
+    <div class="feature-card">
+      <div class="icon-circle">2</div>
+      <h3>Organized Courses</h3>
+      <p>Keep everything structured and clear.</p>
+    </div>
+
+    <div class="feature-card">
+      <div class="icon-circle">3</div>
+      <h3>Responsive Design</h3>
+      <p>Works on all devices perfectly.</p>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <p>© 2026 Course Organizer</p>
+</footer>
+
+</body>
+</html>

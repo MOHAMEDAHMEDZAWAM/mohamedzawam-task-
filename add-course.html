@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Add Course | Course Organizer</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f7fb;
+  color: #222;
+}
+
+/* container */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #3f6df6;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #444;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+  color: #3f6df6;
+}
+
+/* header */
+.sub-header {
+  background: linear-gradient(to right,#eef2ff,#ffffff);
+  padding-bottom: 40px;
+}
+
+.page-title {
+  margin-top: 30px;
+}
+
+.page-title h1 {
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+
+.page-title p {
+  color: #555;
+  font-size: 14px;
+}
+
+/* form section */
+.form-section {
+  margin: 50px auto;
+}
+
+.form-box {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+  max-width: 600px;
+  margin: auto;
+}
+
+.form-box h2 {
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 14px;
+  color: #444;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+}
+
+input:focus, select:focus {
+  border-color: #3f6df6;
+}
+
+/* button */
+.btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #3f6df6;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background: #2f55d4;
+}
+
+/* footer */
+footer {
+  background: #111;
+  color: #ccc;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 40px;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .form-box {
+    width: 95%;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<header class="sub-header">
+
+  <nav class="navbar container">
+    <div class="logo">Course<span>Organizer</span></div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="courses.html">My Courses</a></li>
+      <li><a href="add-course.html" class="active">Add Course</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <div class="container page-title">
+    <h1>Add New Course</h1>
+    <p>Fill the form below to add a new course.</p>
+  </div>
+
+</header>
+
+<main class="form-section">
+
+  <div class="form-box">
+
+    <h2>Course Details</h2>
+
+    <form>
+
+      <div class="form-group">
+        <label>Course Code</label>
+        <input type="text" placeholder="e.g. CS101">
+      </div>
+
+      <div class="form-group">
+        <label>Course Name</label>
+        <input type="text" placeholder="Enter course name">
+      </div>
+
+      <div class="form-group">
+        <label>Instructor</label>
+        <input type="text" placeholder="Instructor name">
+      </div>
+
+      <div class="form-group">
+        <label>Credit Hours</label>
+        <input type="number" placeholder="e.g. 3">
+      </div>
+
+      <div class="form-group">
+        <label>Status</label>
+        <select>
+          <option>Completed</option>
+          <option>In Progress</option>
+          <option>Planned</option>
+        </select>
+      </div>
+
+      <button class="btn" type="submit">Add Course</button>
+
+    </form>
+
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2026 Course Organizer</p>
+</footer>
+
+</body>
+</html>
